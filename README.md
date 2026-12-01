@@ -13,11 +13,12 @@ I enjoy solving challenging engineering problems and transforming research ideas
 ## 🚀 Technical Interests
 
 - Computer Vision & Deep Learning
+- Humanoid&#x20;
 - 3D Object Detection & RGB-D Perception
 - Autonomous Robotics & Navigation
 - Synthetic Data Generation & Data-Centric AI
-- Machine Learning Operations (MLOps)
 - ADAS & Autonomous Driving
+- Drone
 - ROS1 / ROS2 Integration
 
 ## 💻 Technical Skills
@@ -54,6 +55,7 @@ I enjoy solving challenging engineering problems and transforming research ideas
 ## 🤖 Professional Experience
 
 ### Canine White Blood Cell Detection in Blood Smear Imaging — System Developer (Freelance)
+
 *November 9, 2026 – Present*
 
 **KU-VDL (Kasetsart University Veterinary Diagnostic Laboratory)**
@@ -79,6 +81,8 @@ Worked across Computer Vision, Navigation & Control, and State Machine developme
 - Developed ROS2-based 3D object detection, publishing object positions as TF2 coordinate frames.
 - Implemented point cloud-based trash detection, gesture recognition, and face recognition.
 - Managed model training, evaluation, optimization, and Docker-based GPU deployment.
+
+* [Computer Vision — YouTube Playlist](https://www.youtube.com/playlist?list=PLMbxbVyjRvQU)
 
 **State Machine Development (2025 – 2026)**
 
@@ -111,20 +115,23 @@ Worked across Computer Vision, Navigation & Control, and State Machine developme
 
 ## 🏆 Competition Achievements
 
-| Competition | Achievement |
-|---|---|
-| RoboCup@Home Japan Open Platform League 2026 | 🥈 2nd Place |
-| Thailand Open ROS and Smart Robot Competition 2026 | 🥇 1st Place |
-| Thailand Open ROS and Smart Robot Competition 2025 | 🥇 1st Place |
-| RoboCup Japan Open 2024 | 🥈 2nd Place |
-| Autonomous Aerial Vehicle Challenge 2023 | 🏆 Best Technical Report & Best Presentation |
-| IMAV 2023 | International Micro Air Vehicle Conference & Competition |
+| Competition                                        | Achievement                                              |
+| -------------------------------------------------- | -------------------------------------------------------- |
+| RoboCup\@Home Japan Open Platform League 2026      | 🥈 2nd Place                                             |
+| Thailand Open ROS and Smart Robot Competition 2026 | 🥇 1st Place                                             |
+| Thailand Open ROS and Smart Robot Competition 2025 | 🥇 1st Place                                             |
+| RoboCup Japan Open 2024                            | 🥈 2nd Place                                             |
+| Autonomous Aerial Vehicle Challenge 2023           | 🏆 Best Technical Report & Best Presentation             |
+| IMAV 2023                                          | International Micro Air Vehicle Conference & Competition |
 
 ---
 
-## 📚 Learning Resources
+## 📚 Self study project&#x20;
 
-- [Computer Vision — YouTube Playlist](https://www.youtube.com/playlist?list=PLMbxbVyjRvQU)
+Dancing Humanoid robot (Unitree-G1)
+[https://github.com/varilltosh/OPH-V2.git](https://github.com/varilltosh/OPH-V2.git)
+[https://github.com/varilltosh/oppa-humanoid.git](https://github.com/varilltosh/oppa-humanoid.git)\
+
 
 ---
 
@@ -134,12 +141,11 @@ I'm particularly interested in bridging the gap between Machine Learning researc
 
 My long-term interests include:
 
+Humanoid Service Robot&#x20;
+
 - 3D Computer Vision and Sensor Fusion
-- Robotic Manipulation and Object Picking
-- Vision-Language Models (VLMs)
-- Vision-Language-Action Models (VLAs)
-- Physical AI and Autonomous Systems
-- Scalable Robotics Applications
+- 6d pose estimation Robotic Manipulation and Object Picking
+- Physical AI and Autonomous Systems&#x20;
 
 ---
 
