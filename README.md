@@ -58,7 +58,7 @@ I enjoy working across the entire development process, from research and experim
 
 ## 🤖 Professional Experience
 
-### Canine White Blood Cell Detection in Blood Smear Imaging — System Developer (Freelance)
+### Canine White Blood Cell Detection in Blood Smear Imaging — Fullstack Developer (Freelance)
 
 *November 9, 2026 – Present*
 
