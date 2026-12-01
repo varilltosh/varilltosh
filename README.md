@@ -129,8 +129,8 @@ Worked across Computer Vision, Navigation & Control, and State Machine developme
 ## 📚 Self study project&#x20;
 
 Dancing Humanoid robot (Unitree-G1)
-[https://github.com/varilltosh/OPH-V2.git](https://github.com/varilltosh/OPH-V2.git)
-[https://github.com/varilltosh/oppa-humanoid.git](https://github.com/varilltosh/oppa-humanoid.git)\
+-[https://github.com/varilltosh/OPH-V2.git](https://github.com/varilltosh/OPH-V2.git)
+-[https://github.com/varilltosh/oppa-humanoid.git](https://github.com/varilltosh/oppa-humanoid.git)\
 
 
 ---
