@@ -1,12 +1,16 @@
 # Hi, I'm Varintorn Marktoum 👋
 
-### Robotics Software Engineer | Computer Vision Engineer | Machine Learning Engineer
+### Robotics Software Engineer | Computer Vision Engineer
 
-I'm an engineer passionate about building intelligent autonomous systems, with a focus on Computer Vision, Machine Learning, RGB-D Perception, and Robotics.
+I'm a robotics engineer with a background in Electrical Engineering from Kasetsart University and hands-on experience developing autonomous robotic systems.
 
-My experience spans the full development lifecycle, from dataset generation and model training to evaluation, optimization, and real-world deployment in ROS-based robotic systems.
+My journey in robotics started with mobile robots, where I worked on autonomous navigation, perception, and intelligent task execution using platforms such as Pepper and TurtleBot. Over time, I expanded into Computer Vision and Machine Learning, developing RGB-D perception systems, 3D object detection, and deep learning applications for autonomous robots.
 
-I enjoy solving challenging engineering problems and transforming research ideas into practical applications.
+Beyond robotics, I have also explored computer vision applications in automotive systems through ADAS development and veterinary diagnostics through canine white blood cell detection.
+
+Currently, I'm expanding my interests from **autonomous mobile service robots toward humanoid service robots**, exploring how perception, manipulation, and motion control can enable humanoid robots to perform practical tasks in human-centered environments.
+
+I enjoy working across the entire development process, from research and experimentation to building and deploying real-world robotic applications.
 
 ---
 
@@ -139,24 +143,14 @@ Exploring humanoid robotics through the development and experimentation of a dan
 
 ---
 
-## 🎯 What I'm Currently Interested In
+## 🎯 Current Interests
 
-My robotics journey started with autonomous mobile service robots, working on navigation, perception, and intelligent task execution using platforms such as Pepper and TurtleBot.
+- **Humanoid Robotics:** Locomotion, motion control, and whole-body coordination.
+- **3D Computer Vision:** RGB-D perception, sensor fusion, and 6D pose estimation.
+- **Robotic Manipulation:** Object detection, pose estimation, and object picking.
+- **Physical AI:** Intelligent robotic systems that interact with and operate in real-world environments.
 
-I'm now expanding my focus toward **Humanoid Service Robots**, exploring how advances in Computer Vision, 3D Perception, Motion Control, and Physical AI can enable robots to interact with humans and operate in real-world environments.
-
-My current interests include:
-
-- **Humanoid Robotics:** Whole-body control, locomotion, motion planning, and human motion retargeting.
-- **3D Computer Vision:** 6D Pose Estimation, RGB-D Perception, and Sensor Fusion.
-- **Robotic Manipulation:** Object Detection, Pose Estimation, and Object Picking.
-- **Physical AI:** Vision-Language Models (VLMs), Vision-Language-Action Models (VLAs), and Embodied AI.
-- **Humanoid Service Robots:** Developing intelligent humanoid robots capable of assisting people in everyday environments.
-
-**Long-term Goal:** Transition from developing autonomous mobile service robots to building intelligent humanoid service robots that can perform practical tasks in human-centered environments.
-
----
-
+**Long-term Goal:** Contribute to the development of practical humanoid service robots that can assist people in everyday environments.
 ## 📫 Let's Connect
 
 I'm always interested in connecting with people working in Computer Vision, Robotics, Machine Learning, and Physical AI.
