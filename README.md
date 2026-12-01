@@ -126,7 +126,7 @@ Worked across Computer Vision, Navigation & Control, and State Machine developme
 
 ---
 
-## 🤖 Humanoid Robotics Projects
+## 🤖 Self Study Projects
 
 ### Dancing Humanoid Robot — Unitree G1
 *Personal Project / Self-Study*
