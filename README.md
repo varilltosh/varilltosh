@@ -126,26 +126,34 @@ Worked across Computer Vision, Navigation & Control, and State Machine developme
 
 ---
 
-## 📚 Self study project&#x20;
+## 🤖 Humanoid Robotics Projects
 
-Dancing Humanoid robot (Unitree-G1)
--[https://github.com/varilltosh/OPH-V2.git](https://github.com/varilltosh/OPH-V2.git)
--[https://github.com/varilltosh/oppa-humanoid.git](https://github.com/varilltosh/oppa-humanoid.git)\
+### Dancing Humanoid Robot — Unitree G1
+*Personal Project / Self-Study*
 
+Exploring humanoid robotics through the development and experimentation of a dancing humanoid robot using the Unitree G1 platform.
+
+**Repositories:**
+- [OPH-V2](https://github.com/varilltosh/OPH-V2)
+- [Oppa Humanoid](https://github.com/varilltosh/oppa-humanoid)
 
 ---
 
 ## 🎯 What I'm Currently Interested In
 
-I'm particularly interested in bridging the gap between Machine Learning research and real-world robotics applications.
+My robotics journey started with autonomous mobile service robots, working on navigation, perception, and intelligent task execution using platforms such as Pepper and TurtleBot.
 
-My long-term interests include:
+I'm now expanding my focus toward **Humanoid Service Robots**, exploring how advances in Computer Vision, 3D Perception, Motion Control, and Physical AI can enable robots to interact with humans and operate in real-world environments.
 
-Humanoid Service Robot&#x20;
+My current interests include:
 
-- 3D Computer Vision and Sensor Fusion
-- 6d pose estimation Robotic Manipulation and Object Picking
-- Physical AI and Autonomous Systems&#x20;
+- **Humanoid Robotics:** Whole-body control, locomotion, motion planning, and human motion retargeting.
+- **3D Computer Vision:** 6D Pose Estimation, RGB-D Perception, and Sensor Fusion.
+- **Robotic Manipulation:** Object Detection, Pose Estimation, and Object Picking.
+- **Physical AI:** Vision-Language Models (VLMs), Vision-Language-Action Models (VLAs), and Embodied AI.
+- **Humanoid Service Robots:** Developing intelligent humanoid robots capable of assisting people in everyday environments.
+
+**Long-term Goal:** Transition from developing autonomous mobile service robots to building intelligent humanoid service robots that can perform practical tasks in human-centered environments.
 
 ---
 
