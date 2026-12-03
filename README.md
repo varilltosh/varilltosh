@@ -117,18 +117,20 @@ Worked across Computer Vision, Navigation & Control, and State Machine developme
 
 ---
 
+
 ## 🏆 Competition Achievements
 
-| Competition                                        | Achievement                                              |
-| -------------------------------------------------- | -------------------------------------------------------- |
-| RoboCup\@Home Japan Open Platform League 2026      | 🥈 2nd Place                                             |
-| Thailand Open ROS and Smart Robot Competition 2026 | 🥇 1st Place                                             |
-| Thailand Open ROS and Smart Robot Competition 2025 | 🥇 1st Place                                             |
-| Thailand Open ROS and Smart Robot Competition 2024 | 🥇 1st Place                                             |
-| RoboCup Japan Open 2024                            | Participated                                            |
-| Autonomous Aerial Vehicle Challenge 2023           | 🏆 Best Technical Report & Best Presentation             |
-| IMAV 2023                                          | International Micro Air Vehicle Conference & Competition |
-| PM2.5 Innovation Concept Competition 2022          | 🥈 2nd Place                                             |
+| Competition | Achievement |
+|---|---|
+| [RoboCup@Home Japan Open Platform League 2026](https://www.eng.ku.ac.th/news/?p=18920) | 🥈 2nd Place |
+| [Thailand Open ROS and Smart Robot Competition 2026](https://www.eng.ku.ac.th/news/?p=18872) | 🥇 1st Place |
+| [Thailand Open ROS and Smart Robot Competition 2025](https://www.eng.ku.ac.th/news/?p=16166) | 🥇 1st Place |
+| [Thailand Open ROS and Smart Robot Competition 2024](https://www.eng.ku.ac.th/news/?p=12856) | 🥇 1st Place |
+| [RoboCup Japan Open 2024] | Participated |
+| [Autonomous Aerial Vehicle Challenge 2023](https://www.eng.ku.ac.th/news/?p=10853) | 🏆 Best Technical Report & Best Presentation |
+| IMAV 2023 | International Micro Air Vehicle Conference & Competition |
+| [YouThful Issue Competition 2023 (PM2.5 Innovation)](https://www.eng.ku.ac.th/news/?p=10853) | 🥈 2nd Place |
+
 
 ---
 
