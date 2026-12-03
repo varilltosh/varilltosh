@@ -71,8 +71,7 @@ I enjoy working across the entire development process, from research and experim
 
 🎥 [System Demonstration](https://youtu.be/NccFKzee5wY)
 
-### Robotic Software Team — Robotcitizens Laboratory
-
+### Robotic Software Team — Robotcitizens Laboratory (https://www.robotcitizens.org/alumni.html)
 *March 2022 – July 2026*
 
 Worked across Computer Vision, Navigation & Control, and State Machine development teams, contributing to autonomous service robot systems and international robotics competitions.
